@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xde-sindy"
+version = "1.0.0"
+description = "Interpretable Surrogate-Assisted Differential Evolution for Expensive Optimization"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Chen Zhong", email = "czhong@ygu.edu.cn" },
+    { name = "Jie-Yi Su", email = "jysu@ygu.edu.cn" },
+    { name = "Kai-Dong Luo", email = "kdluo@ygu.edu.cn" },
+    { name = "Yun-Feng Peng", email = "2202301022@neepu.edu.cn" },
+    { name = "Min Liu", email = "lumiaqkzj@live.com" },
+    { name = "Han Xiao", email = "XiaoHan_YG@163.com" },
+    { name = "Jeng-Shyang Pan", email = "jengshyangpan@gmail.com" },
+]
+keywords = [
+    "expensive optimization",
+    "surrogate-assisted evolutionary algorithm",
+    "sparse identification",
+    "differential evolution",
+    "interpretable optimization",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+evox = ["evox>=1.4.0"]
+gpu = ["cupy-cuda12x[ctk]"]
+dev = ["pytest>=7.4"]
+
+[project.urls]
+Repository = "https://github.com/JieYiSu/XDE-SINDy"
+
+[tool.setuptools.packages.find]
+include = ["algorithms*", "experiments*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

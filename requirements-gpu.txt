@@ -1,0 +1,2 @@
+# Optional GPU backend (match CUDA major version with your PyTorch installation).
+cupy-cuda12x[ctk]

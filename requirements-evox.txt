@@ -1,0 +1,2 @@
+# Optional EvoX dependency for CEC2022 benchmark evaluation and StdWorkflow integration.
+evox>=1.4.0

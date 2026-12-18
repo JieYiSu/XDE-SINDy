@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "XDE-SINDy: Interpretable Surrogate-Assisted Differential Evolution for Expensive Optimization"
+message: "If you use this software, please cite the accompanying manuscript."
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/JieYiSu/XDE-SINDy"
+authors:
+  - family-names: Zhong
+    given-names: Chen
+    orcid: "https://orcid.org/0000-0002-5936-7195"
+    affiliation: "Yango University"
+  - family-names: Su
+    given-names: Jie-Yi
+    orcid: "https://orcid.org/0009-0008-5245-3614"
+    affiliation: "Yango University"
+  - family-names: Luo
+    given-names: Kai-Dong
+    orcid: "https://orcid.org/0000-0000-3813-5646"
+    affiliation: "Yango University"
+  - family-names: Peng
+    given-names: Yun-Feng
+    orcid: "https://orcid.org/0009-0002-4819-8856"
+    affiliation: "Northeast Electric Power University"
+  - family-names: Liu
+    given-names: Min
+    orcid: "https://orcid.org/0009-0009-9372-2267"
+    affiliation: "Yango University"
+  - family-names: Xiao
+    given-names: Han
+    orcid: "https://orcid.org/0009-0003-6046-8078"
+    affiliation: "Yango University"
+  - family-names: Pan
+    given-names: Jeng-Shyang
+    orcid: "https://orcid.org/0000-0002-3128-9025"
+    affiliation: "VŠB-Technical University of Ostrava & Chaoyang University of Technology"
+keywords:
+  - expensive optimization
+  - surrogate-assisted evolutionary algorithm
+  - sparse identification
+  - differential evolution
+  - interpretable optimization
+  - engineering design

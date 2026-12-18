@@ -1,0 +1,64 @@
+# XDE-SINDy CEC2022 benchmark protocol configuration.
+# EvoX's built-in CEC2022 suite is evaluated across F1-F12 at D=10 and D=20.
+
+benchmark_suite: cec2022
+function_ids: [F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12]
+dimensions: [10, 20]
+
+# True evaluation budget (initial Latin hypercube design is included).
+iterations: 500
+population_size: 100
+surrogate_start: 100
+real_batch_size: 10
+repeats: 25
+
+# Generic normalized white-box dictionary (aggregate benchmark terms disabled).
+include_aggregate_terms: false
+aggregate_harmonics: [1, 2]
+surrogate_refit_interval: 5
+max_surrogate_samples: 128
+surrogate_samples_per_dimension: 2.0
+dimension_aware_surrogate_sampling_enabled: true
+improvement_degree: 1
+active_variable_screening_enabled: false
+max_active_variables: 32
+block_mutation_size: null
+
+# Risk-aware adaptive DE control parameters.
+de_p_best_rate: 0.20
+de_archive_multiplier: 2
+de_memory_size: 8
+de_strategy_learning_rate: 0.15
+de_strategy_guard_enabled: true
+de_high_dimension_threshold: 30
+de_strategy_probability_floor: 0.10
+de_local_strategy_max_probability: 0.55
+relative_improvement_mode: auto
+relative_improvement_tolerance: 5.0e-4
+de_policy_probe_count: 4
+de_policy_update_interval: 5
+de_global_candidate_fraction: 0.35
+
+# Ensemble sparse surrogate, k-NN residual correction, and trust-region gating.
+max_screening_audit_records: 8
+max_candidate_audit_records: 8192
+interaction_screening_interval: 5
+uncertainty_candidate_fraction: 1.0
+uncertainty_evaluation_interval: 1
+min_improvement_validation_samples: 32
+improvement_policy_weight: 0.25
+n_ensemble_models: 4
+uncertainty_weight: 0.20
+trust_threshold: 0.15
+target_transform: robust_affine
+target_clip: 8.0
+local_correction: true
+hierarchical_additive_backbone: true
+adaptive_structure_selection: true
+local_k: 5
+max_distance_reference: 256
+
+# Unified CPU execution boundary and output directory (gitignored).
+compute_backend: cpu
+random_seed: 7
+output_dir: outputs/cec2022_xde_sindy
